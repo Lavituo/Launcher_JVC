@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta oficial JVC Clean TV (sin predominancia azul) -->
+    <color name="bg_primary">#101114</color>
+    <color name="surface_primary">#191B20</color>
+    <color name="surface_secondary">#22252C</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#A1A1AA</color>
+    <color name="accent_gold">#D4AF70</color>
+
+    <!-- Tokens estructurales neutros y dorado sutil -->
+    <color name="border_subtle">#2B2C30</color>
+    <color name="border_divider">#232428</color>
+    <color name="accent_gold_tint">#1FD4AF70</color>
+    <color name="accent_gold_border_soft">#66D4AF70</color>
+    <color name="status_active">#4ADE80</color>
+    <color name="status_standby">#D4AF70</color>
+    <color name="danger_bg">#3A1E22</color>
+    <color name="danger_border">#7A3B42</color>
+    <color name="danger_text">#F2A7AE</color>
+</resources>

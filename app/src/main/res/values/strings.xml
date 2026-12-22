@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JVC Clean TV</string>
+    <string name="brand_prefix">JVC</string>
+    <string name="brand_suffix">CLEAN TV</string>
+
+    <!-- Barra superior -->
+    <string name="top_action_home">Inicio</string>
+    <string name="top_action_settings">Ajustes</string>
+    <string name="top_action_system">Sistema</string>
+
+    <!-- Secciones principales -->
+    <string name="section_favorites">FAVORITOS</string>
+    <string name="section_all_apps">APLICACIONES</string>
+    <string name="section_favorites_tip">Mantén pulsado OK o pulsa MENÚ sobre una app para fijar</string>
+    <string name="favorites_empty_hint">Sin favoritos fijados · Mantén pulsado OK o pulsa MENÚ en cualquier aplicación para añadirla aquí</string>
+    <string name="apps_count_format">%1$d instaladas</string>
+    <string name="favorites_count_format">%1$d</string>
+
+    <!-- Estados del catálogo -->
+    <string name="apps_loading">Cargando aplicaciones instaladas…</string>
+    <string name="apps_empty">No se encontraron aplicaciones lanzables en este televisor.</string>
+
+    <!-- Feedback de favoritos y lanzamiento -->
+    <string name="favorite_added">%1$s añadida a favoritos</string>
+    <string name="favorite_removed">%1$s quitada de favoritos</string>
+    <string name="launch_error_not_installed">%1$s ya no está instalada o está deshabilitada. Actualizando lista…</string>
+    <string name="launch_error_no_activity">%1$s no dispone de una pantalla principal para abrirse.</string>
+    <string name="launch_error_generic">No se pudo abrir %1$s.</string>
+
+    <!-- Diálogo de diagnóstico (funcionalidades de Fase 1 preservadas) -->
+    <string name="dialog_system_title">Diagnóstico y sistema</string>
+    <string name="section_launcher_status">ESTADO DEL LAUNCHER</string>
+    <string name="status_default_active">Launcher predeterminado activo</string>
+    <string name="status_default_standby">Registrado como inicio · Listo para activar</string>
+    <string name="status_active_detail">Al pulsar HOME volverás aquí. Google TV sigue instalado y disponible.</string>
+    <string name="status_standby_detail">Usa el selector de inicio para alternar entre JVC Clean TV y Google TV.</string>
+
+    <string name="spec_system_label">SISTEMA</string>
+    <string name="spec_abi_label">ARQUITECTURA</string>
+    <string name="spec_display_label">PANTALLA</string>
+    <string name="spec_ram_label">MEMORIA RAM</string>
+    <string name="spec_placeholder">--</string>
+
+    <string name="packages_summary_format">Catálogo local: %1$d apps TV · %2$d apps estándar · %3$d launchers HOME</string>
+    <string name="dialog_btn_choose_home">Cambiar launcher</string>
+    <string name="dialog_btn_rescan">Actualizar apps</string>
+    <string name="dialog_btn_close">Cerrar</string>
+
+    <!-- Mensajes de sistema -->
+    <string name="feedback_home_settings_fallback">Se abrieron los ajustes generales porque este televisor oculta el acceso directo de inicio.</string>
+    <string name="feedback_intent_unavailable">No se encontró una pantalla de configuración compatible en este dispositivo.</string>
+    <string name="feedback_scan_done">Catálogo actualizado localmente.</string>
+
+    <!-- Barra inferior contextual DPAD -->
+    <string name="footer_hint_default">Flechas: navegar  ·  OK: abrir  ·  Mantener OK / MENÚ: favorito</string>
+    <string name="footer_hint_app_add">OK: abrir  ·  Mantener OK o MENÚ: añadir a favoritos</string>
+    <string name="footer_hint_app_remove">OK: abrir  ·  Mantener OK o MENÚ: quitar de favoritos</string>
+    <string name="footer_hint_topbar">OK: seleccionar  ·  Abajo: volver a aplicaciones</string>
+
+    <!-- Accesos Fase 3 en barra superior -->
+    <string name="top_action_files">Archivos</string>
+    <string name="top_action_apk">APK</string>
+    <string name="top_action_storage">Espacio</string>
+
+    <!-- Ubicaciones compartidas -->
+    <string name="location_downloads">Descargas</string>
+    <string name="location_internal_shared">Almacenamiento</string>
+    <string name="location_internal_subtitle">Espacio compartido</string>
+    <string name="location_usb_default">Unidad USB</string>
+    <string name="location_usb_subtitle">Almacenamiento externo</string>
+    <string name="location_saf_default">Carpeta vinculada</string>
+    <string name="location_saf_subtitle">Acceso SAF</string>
+
+    <!-- Módulo 1: Explorador de archivos -->
+    <string name="files_title">Explorador de archivos</string>
+    <string name="files_section_locations">UBICACIONES</string>
+    <string name="files_btn_sort_name">Orden: Nombre</string>
+    <string name="files_btn_sort_size">Orden: Tamaño</string>
+    <string name="files_btn_sort_date">Orden: Fecha</string>
+    <string name="files_btn_new_folder">Nueva carpeta</string>
+    <string name="files_btn_refresh">Actualizar</string>
+    <string name="files_btn_link_saf">Añadir USB / SAF</string>
+    <string name="files_loading">Cargando contenido…</string>
+    <string name="files_empty">Esta carpeta está vacía.</string>
+    <string name="files_no_access_banner">Para ver y administrar tus archivos en Android TV 11, concede permiso de acceso al almacenamiento.</string>
+    <string name="files_btn_grant_access">Conceder acceso</string>
+    <string name="files_saf_unavailable">Este televisor no incluye el selector de documentos (DocumentsUI) en su firmware. Concede acceso al almacenamiento para ver Descargas y unidades USB montadas.</string>
+    <string name="files_saf_linked">Carpeta vinculada mediante SAF.</string>
+    <string name="files_saf_failed">No se pudo guardar el permiso persistente de esta carpeta.</string>
+    <string name="files_type_folder">CARPETA</string>
+    <string name="files_footer_hint">Flechas: navegar  ·  OK: abrir  ·  Mantener OK / MENÚ: acciones  ·  BACK: subir</string>
+    <string name="files_no_viewer">No hay ninguna aplicación instalada capaz de abrir este tipo de archivo.</string>
+    <string name="files_open_error">No se pudo abrir el archivo seleccionado.</string>
+    <string name="files_folder_created">Carpeta creada correctamente.</string>
+    <string name="files_folder_create_error">No se pudo crear la carpeta. Verifica permisos o si ya existe.</string>
+    <string name="files_folder_invalid_name">Ingresa un nombre válido sin barras ni caracteres especiales.</string>
+    <string name="files_deleted_ok">Elemento eliminado.</string>
+    <string name="files_delete_error">No se pudo eliminar el elemento seleccionado.</string>
+    <string name="files_dialog_new_folder_title">Crear carpeta</string>
+    <string name="files_dialog_new_folder_hint">Nombre de la carpeta</string>
+    <string name="files_dialog_create">Crear</string>
+    <string name="files_dialog_cancel">Cancelar</string>
+    <string name="files_dialog_actions_title">Acciones del elemento</string>
+    <string name="files_action_open">Abrir</string>
+    <string name="files_action_install_apk">Instalar APK</string>
+    <string name="files_action_delete">Eliminar</string>
+    <string name="files_confirm_delete_title">Confirmar eliminación</string>
+    <string name="files_confirm_delete_body">¿Seguro que deseas eliminar «%1$s» (%2$s)? Esta acción no se puede deshacer.</string>
+    <string name="files_confirm_delete_folder_body">¿Seguro que deseas eliminar la carpeta «%1$s» y todo su contenido? Esta acción no se puede deshacer.</string>
+    <string name="files_detail_format">%1$s  ·  %2$s  ·  Modificado: %3$s</string>
+
+    <!-- Módulo 2: Administrador de APK -->
+    <string name="apk_title">Administrador de APK</string>
+    <string name="apk_btn_refresh">Buscar APK</string>
+    <string name="apk_btn_permission_ok">Instalación permitida</string>
+    <string name="apk_btn_permission_needed">Permitir instalar APK</string>
+    <string name="apk_btn_explorer">Ir a Archivos</string>
+    <string name="apk_loading">Buscando archivos .apk accesibles…</string>
+    <string name="apk_empty">No se encontraron archivos .apk en Descargas, almacenamiento compartido ni unidades USB.</string>
+    <string name="apk_count_format">%1$d archivos APK encontrados</string>
+    <string name="apk_detail_section">INFORMACIÓN DEL PAQUETE</string>
+    <string name="apk_detail_select_prompt">Selecciona un archivo APK de la lista para revisar sus datos antes de instalarlo.</string>
+    <string name="apk_field_package">Paquete</string>
+    <string name="apk_field_version">Versión</string>
+    <string name="apk_field_size">Tamaño</string>
+    <string name="apk_field_date">Fecha</string>
+    <string name="apk_field_location">Ubicación</string>
+    <string name="apk_status_valid">APK válido y compatible con Android 11</string>
+    <string name="apk_status_incompatible_sdk">Incompatible: requiere Android API %1$d (este TV usa API %2$d)</string>
+    <string name="apk_status_invalid">Archivo APK inválido o dañado</string>
+    <string name="apk_btn_install">Instalar APK</string>
+    <string name="apk_btn_delete_file">Eliminar archivo</string>
+    <string name="apk_footer_hint">Flechas: navegar  ·  OK: revisar / instalar  ·  Derecha: panel de acciones  ·  BACK: volver</string>
+    <string name="apk_perm_dialog_title">Autorizar instalación de APK</string>
+    <string name="apk_perm_dialog_body">Android 11 requiere tu autorización para que JVC Clean TV pueda abrir el instalador oficial.\n\n1. Pulsa «Abrir ajustes».\n2. Activa «JVC Clean TV» en Fuentes desconocidas.\n3. Pulsa BACK para volver e instalar el archivo.</string>
+    <string name="apk_perm_dialog_open">Abrir ajustes</string>
+    <string name="apk_install_launch_error">No se pudo iniciar el instalador oficial de Android para este archivo.</string>
+    <string name="apk_delete_confirm_body">¿Deseas eliminar únicamente el archivo descargado «%1$s» (%2$s)? No desinstala ninguna aplicación del televisor.</string>
+    <string name="apk_deleted_ok">Archivo APK eliminado.</string>
+    <string name="apk_delete_failed">No se pudo eliminar el archivo APK.</string>
+
+    <!-- Módulo 3: Almacenamiento -->
+    <string name="storage_title">Almacenamiento</string>
+    <string name="storage_btn_downloads">Ir a Descargas</string>
+    <string name="storage_btn_apks">Ver archivos APK</string>
+    <string name="storage_btn_refresh">Actualizar</string>
+    <string name="storage_section_internal">ALMACENAMIENTO INTERNO</string>
+    <string name="storage_section_usb">UNIDADES USB</string>
+    <string name="storage_usb_none">No se detectan unidades USB montadas.</string>
+    <string name="storage_label_total">CAPACIDAD TOTAL</string>
+    <string name="storage_label_used">ESPACIO OCUPADO</string>
+    <string name="storage_label_free">ESPACIO LIBRE</string>
+    <string name="storage_percent_format">%1$d%% en uso</string>
+    <string name="storage_honest_note">La limpieza manual libera espacio de almacenamiento eliminando solo los archivos que elijas. No borra cachés privadas ni modifica memoria RAM.</string>
+    <string name="storage_section_cleanup">LIMPIEZA MANUAL SELECTIVA</string>
+    <string name="storage_tab_large">Grandes (≥20 MB)</string>
+    <string name="storage_tab_apks">Archivos APK</string>
+    <string name="storage_tab_old">Antiguos (&gt;30 días)</string>
+    <string name="storage_cleanup_loading">Analizando archivos accesibles…</string>
+    <string name="storage_cleanup_empty">No hay archivos en esta categoría.</string>
+    <string name="storage_selected_summary_none">0 seleccionados · Pulsa OK para marcar archivos</string>
+    <string name="storage_selected_summary_format">%1$d seleccionados · %2$s por liberar</string>
+    <string name="storage_btn_clear_selection">Limpiar</string>
+    <string name="storage_btn_delete_selected">Eliminar seleccionados</string>
+    <string name="storage_confirm_batch_body">¿Eliminar definitivamente %1$d archivo(s) seleccionado(s) (%2$s)? Esta acción es irreversible y solo afecta a tus archivos marcados.</string>
+    <string name="storage_batch_deleted_format">Se eliminaron %1$d archivo(s) (%2$s liberados).</string>
+    <string name="storage_batch_partial_format">Se eliminaron %1$d de %2$d archivos.</string>
+    <string name="storage_footer_hint">Flechas: navegar  ·  OK: marcar/desmarcar archivo  ·  BACK: volver</string>
+
+    <!-- Fase 4: Rediseño premium de pantalla principal -->
+    <string name="brand_clean">Clean</string>
+    <string name="brand_tv">TV</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_favorites">Favoritos</string>
+    <string name="nav_apps">Aplicaciones</string>
+    <string name="nav_files">Archivos</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <string name="hero_welcome_prefix">Bienvenido a</string>
+    <string name="hero_welcome_title">JVC Clean TV</string>
+    <string name="hero_welcome_subtitle">Tu televisor, más simple, más completo.</string>
+
+    <string name="home_section_favorites">Tus favoritos</string>
+    <string name="home_section_recents">Aplicaciones recientes</string>
+    <string name="home_link_view_all">Ver todas →</string>
+    <string name="home_link_clear_recents">Limpiar historial</string>
+    <string name="home_tile_add_favorite">Agregar</string>
+    <string name="home_tile_all_apps">Todas las apps</string>
+    <string name="home_recents_cleared">Historial de recientes limpiado.</string>
+    <string name="home_recents_empty_hint">Las apps que abras desde aquí aparecerán en recientes.</string>
+    <string name="home_all_apps_title">Todas las aplicaciones</string>
+    <string name="home_all_apps_hint">OK: abrir  ·  Mantener OK / MENÚ: favorito  ·  BACK: volver a Inicio</string>
+
+    <!-- Panel lateral derecho de información real -->
+    <string name="info_label_model">Modelo</string>
+    <string name="info_label_android">Android</string>
+    <string name="info_label_ram">RAM</string>
+    <string name="info_label_storage">Almacenamiento</string>
+    <string name="quick_access_title">Accesos rápidos</string>
+    <string name="quick_access_files">Archivos</string>
+    <string name="quick_access_downloads">Descargas</string>
+    <string name="quick_access_clean">Limpiar</string>
+
+    <!-- Selector modal de favoritos y menú de ajustes -->
+    <string name="picker_favorites_title">Administrar favoritos</string>
+    <string name="picker_favorites_subtitle">Pulsa OK para marcar o desmarcar aplicaciones en Tus favoritos.</string>
+    <string name="picker_favorites_done">Listo</string>
+
+    <string name="settings_hub_title">Ajustes y utilidades</string>
+    <string name="settings_hub_tv_settings">Ajustes del televisor</string>
+    <string name="settings_hub_default_home">Elegir launcher predeterminado</string>
+    <string name="settings_hub_apk_manager">Administrador de APK</string>
+    <string name="settings_hub_diagnostics">Diagnóstico del sistema</string>
+    <string name="settings_hub_wallpaper">Fondo de pantalla y transparencia</string>
+
+    <!-- Módulo adicional: Fondos de pantalla y transparencia adaptable -->
+    <string name="wallpaper_title">Fondo de pantalla</string>
+    <string name="wallpaper_btn_system_picker">Selector sistema</string>
+    <string name="wallpaper_btn_refresh">Buscar imágenes</string>
+    <string name="wallpaper_btn_restore">Restaurar original</string>
+    <string name="wallpaper_section_gallery">IMÁGENES EN TV Y USB (JPG · PNG · WEBP)</string>
+    <string name="wallpaper_count_format">%1$d imágenes</string>
+    <string name="wallpaper_loading">Buscando imágenes accesibles…</string>
+    <string name="wallpaper_empty">No se encontraron imágenes JPG, PNG o WebP en Descargas, Imágenes ni USB.</string>
+    <string name="wallpaper_picker_unavailable">Este televisor no incluye selector de documentos del sistema. Coloca tus imágenes en Descargas, Imágenes o en una unidad USB.</string>
+    <string name="wallpaper_section_preview">VISTA PREVIA EN VIVO</string>
+    <string name="wallpaper_preview_default_label">Tema predeterminado JVC Clean TV</string>
+    <string name="wallpaper_label_transparency">Transparencia de paneles</string>
+    <string name="wallpaper_label_darkness">Oscurecimiento del fondo</string>
+    <string name="wallpaper_percent_value">%1$d%%</string>
+    <string name="wallpaper_btn_apply">Aplicar fondo y ajustes</string>
+    <string name="wallpaper_applied_ok">Fondo y apariencia aplicados correctamente.</string>
+    <string name="wallpaper_apply_error">No se pudo procesar la imagen seleccionada.</string>
+    <string name="wallpaper_restored_ok">Se restauró el tema original de JVC Clean TV.</string>
+    <string name="wallpaper_footer_hint">Flechas: navegar  ·  OK: vista previa / ajustar  ·  BACK: volver</string>
+</resources>

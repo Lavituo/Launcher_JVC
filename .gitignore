@@ -1,0 +1,38 @@
+# Gradle & Android Studio
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+.cxx/
+.kotlin/
+
+# Compiled packages
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Signing keys, certificates & secrets (NEVER commit)
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+*.crt
+keystore.properties
+signing.properties
+secrets.properties
+.env
+.env.*
+google-services.json
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp

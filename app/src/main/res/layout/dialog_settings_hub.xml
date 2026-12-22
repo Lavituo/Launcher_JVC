@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="420dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_dialog_surface"
+    android:minWidth="420dp"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium"
+        android:includeFontPadding="false"
+        android:text="@string/settings_hub_title"
+        android:textColor="@color/accent_gold"
+        android:textSize="@dimen/text_headline" />
+
+    <TextView
+        android:id="@+id/btnHubWallpaper"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginTop="14dp"
+        android:background="@drawable/bg_top_pill"
+        android:clickable="true"
+        android:focusable="true"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:maxLines="1"
+        android:text="@string/settings_hub_wallpaper"
+        android:textColor="@color/accent_gold"
+        android:textSize="@dimen/text_card_title" />
+
+    <TextView
+        android:id="@+id/btnHubTvSettings"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_top_pill"
+        android:clickable="true"
+        android:focusable="true"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:maxLines="1"
+        android:text="@string/settings_hub_tv_settings"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/text_card_title" />
+
+    <TextView
+        android:id="@+id/btnHubDefaultHome"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_top_pill"
+        android:clickable="true"
+        android:focusable="true"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:maxLines="1"
+        android:text="@string/settings_hub_default_home"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/text_card_title" />
+
+    <TextView
+        android:id="@+id/btnHubApkManager"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_top_pill"
+        android:clickable="true"
+        android:focusable="true"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:maxLines="1"
+        android:text="@string/settings_hub_apk_manager"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/text_card_title" />
+
+    <TextView
+        android:id="@+id/btnHubDiagnostics"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_top_pill"
+        android:clickable="true"
+        android:focusable="true"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:maxLines="1"
+        android:text="@string/settings_hub_diagnostics"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/text_card_title" />
+
+    <TextView
+        android:id="@+id/btnHubClose"
+        android:layout_width="match_parent"
+        android:layout_height="38dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_top_pill"
+        android:clickable="true"
+        android:focusable="true"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:maxLines="1"
+        android:text="@string/dialog_btn_close"
+        android:textColor="@color/accent_gold"
+        android:textSize="@dimen/text_body" />
+
+</LinearLayout>

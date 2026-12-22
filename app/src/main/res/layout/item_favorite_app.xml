@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/favCardRoot"
+    android:layout_width="@dimen/fav_card_width"
+    android:layout_height="@dimen/fav_card_height"
+    android:layout_marginEnd="10dp"
+    android:background="@drawable/bg_app_tile"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="12dp"
+    android:paddingEnd="12dp">
+
+    <ImageView
+        android:id="@+id/ivFavIcon"
+        android:layout_width="@dimen/fav_icon_size"
+        android:layout_height="@dimen/fav_icon_size"
+        android:contentDescription="@null"
+        android:scaleType="fitCenter"
+        tools:src="@mipmap/ic_launcher" />
+
+    <TextView
+        android:id="@+id/tvFavLabel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="6dp"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:fontFamily="sans-serif-medium"
+        android:maxLines="1"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/text_card_title"
+        tools:text="YouTube" />
+
+    <ImageView
+        android:id="@+id/ivFavStar"
+        android:layout_width="13dp"
+        android:layout_height="13dp"
+        android:contentDescription="@null"
+        android:src="@drawable/ic_star_filled" />
+
+</LinearLayout>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Capa vectorial oscura + arco dorado curvo fiel al banner panorámico de referencia -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="960dp"
+    android:height="200dp"
+    android:viewportWidth="960"
+    android:viewportHeight="200">
+
+    <!-- Fondo oscuro izquierdo que garantiza 100% legibilidad del texto de bienvenida -->
+    <path
+        android:fillColor="#0E1014"
+        android:pathData="M0,0H475C410,45 362,115 344,200H0Z" />
+
+    <!-- Arco metálico dorado característico separando texto y paisaje -->
+    <path android:pathData="M475,0H446C382,48 336,116 320,200H352C368,118 412,50 475,0Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="330"
+                android:endY="200"
+                android:startX="465"
+                android:startY="0"
+                android:type="linear">
+                <item
+                    android:color="#559B7B43"
+                    android:offset="0.0" />
+                <item
+                    android:color="#D4AF70"
+                    android:offset="0.55" />
+                <item
+                    android:color="#F0D29A"
+                    android:offset="0.82" />
+                <item
+                    android:color="#A8864D"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Viñeta oscura sutil inferior para fundirse con el fondo del dashboard -->
+    <path android:pathData="M0,152H960V200H0Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="480"
+                android:endY="200"
+                android:startX="480"
+                android:startY="152"
+                android:type="linear">
+                <item
+                    android:color="#00101114"
+                    android:offset="0.0" />
+                <item
+                    android:color="#CC101114"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

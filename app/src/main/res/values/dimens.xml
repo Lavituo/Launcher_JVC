@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Márgenes seguros contra overscan para 1280x720 @ 213 dpi (~960x540 dp) -->
+    <dimen name="tv_overscan_horizontal">38dp</dimen>
+    <dimen name="tv_overscan_vertical">22dp</dimen>
+
+    <!-- Radios y trazos -->
+    <dimen name="card_radius">10dp</dimen>
+    <dimen name="pill_radius">8dp</dimen>
+    <dimen name="chip_radius">8dp</dimen>
+    <dimen name="focus_stroke_width">2dp</dimen>
+    <dimen name="panel_padding">18dp</dimen>
+
+    <!-- Dimensiones de tarjetas TV (compactas, sin sobredimensionar) -->
+    <dimen name="app_tile_height">102dp</dimen>
+    <dimen name="app_tile_icon_size">46dp</dimen>
+    <dimen name="fav_card_width">168dp</dimen>
+    <dimen name="fav_card_height">58dp</dimen>
+    <dimen name="fav_icon_size">34dp</dimen>
+
+    <!-- Tipografía calibrada para televisión 720p a 3 metros -->
+    <dimen name="text_brand">18sp</dimen>
+    <dimen name="text_clock">22sp</dimen>
+    <dimen name="text_headline">16sp</dimen>
+    <dimen name="text_card_title">13sp</dimen>
+    <dimen name="text_body">12sp</dimen>
+    <dimen name="text_caption">11sp</dimen>
+</resources>

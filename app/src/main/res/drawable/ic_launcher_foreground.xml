@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Marco minimalista de televisor -->
+    <path
+        android:fillColor="#191B20"
+        android:strokeColor="#D4AF70"
+        android:strokeWidth="3.5"
+        android:pathData="M28,33H80C82.2,33 84,34.8 84,37V67C84,69.2 82.2,71 80,71H28C25.8,71 24,69.2 24,67V37C24,34.8 25.8,33 28,33Z" />
+    <!-- Barra base del soporte -->
+    <path
+        android:fillColor="#D4AF70"
+        android:pathData="M42,76H66C67.1,76 68,76.9 68,78C68,79.1 67.1,80 66,80H42C40.9,80 40,79.1 40,78C40,76.9 40.9,76 42,76Z" />
+    <!-- Cuatro bloques limpios representando el dashboard -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,43H50V51H34Z" />
+    <path
+        android:fillColor="#D4AF70"
+        android:pathData="M54,43H74V51H54Z" />
+    <path
+        android:fillColor="#22252C"
+        android:pathData="M34,55H58V61H34Z" />
+    <path
+        android:fillColor="#22252C"
+        android:pathData="M62,55H74V61H62Z" />
+</vector>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Banner Android TV reglamentario 320x180 dp en estilo oscuro y dorado -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <!-- Fondo principal -->
+    <path
+        android:fillColor="#101114"
+        android:pathData="M0,0H320V180H0Z" />
+    <!-- Superficie interior -->
+    <path
+        android:fillColor="#191B20"
+        android:strokeColor="#2A2E37"
+        android:strokeWidth="1.5"
+        android:pathData="M18,18H302C306.4,18 310,21.6 310,26V154C310,158.4 306.4,162 302,162H18C13.6,162 10,158.4 10,154V26C10,21.6 13.6,18 18,18Z" />
+    <!-- Barra de acento dorada izquierda -->
+    <path
+        android:fillColor="#D4AF70"
+        android:pathData="M34,48H39V132H34Z" />
+    <!-- Monograma minimalista de pantalla -->
+    <path
+        android:fillColor="#22252C"
+        android:strokeColor="#D4AF70"
+        android:strokeWidth="2.5"
+        android:pathData="M56,54H134C137.3,54 140,56.7 140,60V108C140,111.3 137.3,114 134,114H56C52.7,114 50,111.3 50,108V60C50,56.7 52.7,54 56,54Z" />
+    <path
+        android:fillColor="#D4AF70"
+        android:pathData="M78,122H112V126H78Z" />
+    <!-- Bloques limpios del dashboard dentro del marco -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M62,66H90V78H62Z" />
+    <path
+        android:fillColor="#D4AF70"
+        android:pathData="M96,66H128V78H96Z" />
+    <path
+        android:fillColor="#A1A1AA"
+        android:pathData="M62,86H104V96H62Z" />
+    <path
+        android:fillColor="#A1A1AA"
+        android:pathData="M110,86H128V96H110Z" />
+    <!-- Líneas tipográficas abstractas a la derecha -->
+    <path
+        android:fillColor="#D4AF70"
+        android:pathData="M164,64H224V74H164Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M164,84H284V96H164Z" />
+    <path
+        android:fillColor="#A1A1AA"
+        android:pathData="M164,108H256V115H164Z" />
+</vector>

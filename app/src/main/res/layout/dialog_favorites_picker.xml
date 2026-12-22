@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="460dp"
+    android:layout_height="400dp"
+    android:background="@drawable/bg_dialog_surface"
+    android:minWidth="460dp"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium"
+        android:includeFontPadding="false"
+        android:text="@string/picker_favorites_title"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/text_headline" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/picker_favorites_subtitle"
+        android:textColor="@color/text_secondary"
+        android:textSize="@dimen/text_caption" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvFavoritesPicker"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="12dp"
+        android:layout_weight="1"
+        android:overScrollMode="never"
+        tools:listitem="@layout/item_favorite_picker_row" />
+
+    <TextView
+        android:id="@+id/btnPickerDone"
+        android:layout_width="wrap_content"
+        android:layout_height="38dp"
+        android:layout_gravity="end"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_top_pill"
+        android:clickable="true"
+        android:focusable="true"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:maxLines="1"
+        android:minWidth="104dp"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:text="@string/picker_favorites_done"
+        android:textColor="@color/accent_gold"
+        android:textSize="@dimen/text_body" />
+
+</LinearLayout>
