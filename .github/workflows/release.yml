@@ -30,11 +30,36 @@ jobs:
       - name: Build Debug APK (ARMv7 / Android 11)
         run: ./gradlew assembleDebug --no-daemon
 
-      - name: Prepare release asset
+      - name: Prepare release asset and notes
         run: |
           TAG="${GITHUB_REF_NAME}"
-          cp app/build/outputs/apk/debug/app-debug.apk "JVC-Clean-TV-${TAG}-android11-armv7.apk"
-          sha256sum "JVC-Clean-TV-${TAG}-android11-armv7.apk" > "JVC-Clean-TV-${TAG}-android11-armv7.apk.sha256"
+          APK_FILE="JVC-Clean-TV-${TAG}-android11-armv7.apk"
+          SHA_FILE="${APK_FILE}.sha256"
+          cp app/build/outputs/apk/debug/app-debug.apk "${APK_FILE}"
+          sha256sum "${APK_FILE}" > "${SHA_FILE}"
+          {
+            echo "## JVC Clean TV ${TAG}"
+            echo ""
+            echo "Launcher independiente, minimalista y liviano para **Android TV 11**, optimizado para hardware ARMv7 de recursos limitados (JVC 2K ISDB TV · RTD2841A · 1.5 GB RAM · 1280x720)."
+            echo ""
+            echo "### Funcionalidades incluidas en ${TAG}"
+            echo "- **Dashboard premium oscuro y dorado**: barra superior DPAD de 5 pestañas (Inicio, Favoritos, Aplicaciones, Archivos, Ajustes), banner panorámico local y reloj/fecha."
+            echo "- **Favoritos y Recientes**: favoritos persistentes (+ Agregar) e historial local de aplicaciones lanzadas desde el launcher."
+            echo "- **Panel lateral real**: Modelo, Android, RAM total y Almacenamiento (StatFs) por APIs oficiales + Accesos rápidos."
+            echo "- **Explorador de archivos**: Descargas, almacenamiento compartido, USB montados y SAF, creación de carpetas, ordenación y eliminación con confirmación."
+            echo "- **Administrador de APK**: escaneo local, inspección previa de metadatos/compatibilidad e instalación mediante el instalador oficial de Android."
+            echo "- **Almacenamiento y limpieza manual**: detección selectiva de archivos grandes, APK y antiguos con eliminación únicamente bajo confirmación explícita."
+            echo "- **Fondos de pantalla y transparencia adaptable**: imágenes JPG/PNG/WebP desde TV o USB, vista previa en vivo, transparencia de paneles, oscurecimiento configurable y restauración al tema original."
+            echo ""
+            echo "### Instalación rápida por ADB"
+            echo '```powershell'
+            echo "adb connect <IP_DEL_TV>:5555"
+            echo "adb install -r ${APK_FILE}"
+            echo "adb shell am start -n com.jvccleantv.launcher/.ui.MainActivity"
+            echo '```'
+            echo ""
+            echo "Compatible con Android 11+ (minSdk 30, armeabi-v7a). No modifica firmware ni desactiva Google TV Launcher."
+          } > release_notes.md
 
       - name: Publish GitHub Release
         env:
@@ -45,24 +70,4 @@ jobs:
           SHA_FILE="${APK_FILE}.sha256"
           gh release create "${TAG}" "${APK_FILE}" "${SHA_FILE}" \
             --title "JVC Clean TV ${TAG}" \
-            --notes "## JVC Clean TV ${TAG}
-
-Launcher independiente, minimalista y liviano para **Android TV 11** optimizado para hardware ARMv7 de recursos limitados (JVC 2K ISDB TV · RTD2841A · 1.5 GB RAM · 1280×720).
-
-### Novedades incluidas en ${TAG}
-- **Dashboard premium oscuro y dorado**: barra superior de 5 pestañas DPAD (Inicio, Favoritos, Aplicaciones, Archivos, Ajustes), banner panorámico local sin conexión y reloj/fecha.
-- **Favoritos y Recientes**: gestión de favoritos persistentes (\`+ Agregar\`) e historial local de aplicaciones lanzadas desde el launcher.
-- **Panel lateral real**: lectura directa mediante APIs oficiales de Modelo, Android, RAM total y Almacenamiento (\`StatFs\`), más tarjeta de **Accesos rápidos**.
-- **Explorador de archivos**: navegación en Descargas, almacenamiento compartido, USB montados y SAF, creación de carpetas, ordenación y eliminación con confirmación.
-- **Administrador de APK**: detección, inspección previa de metadatos/compatibilidad e instalación mediante el instalador oficial de Android.
-- **Almacenamiento y limpieza manual**: detección selectiva de archivos grandes, APK y antiguos con eliminación únicamente bajo confirmación explícita.
-- **Fondos de pantalla y transparencia adaptable**: imágenes JPG/PNG/WebP desde TV o USB, vista previa en vivo, transparencia de paneles, oscurecimiento configurable y restauración al tema original.
-
-### Instalación rápida por ADB
-\`\`\`powershell
-adb connect <IP_DEL_TV>:5555
-adb install -r ${APK_FILE}
-adb shell am start -n com.jvccleantv.launcher/.ui.MainActivity
-\`\`\`
-
-Compatible con Android 11+ (\`minSdk 30\`, \`armeabi-v7a\`). No modifica firmware ni desactiva Google TV Launcher."
+            --notes-file release_notes.md
