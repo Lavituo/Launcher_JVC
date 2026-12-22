@@ -22,13 +22,21 @@ jobs:
           distribution: temurin
           java-version: '21'
 
+      - name: Set up Android SDK 35 & accept licenses
+        run: |
+          SDK_DIR="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          echo "ANDROID_HOME=${SDK_DIR}" >> "$GITHUB_ENV"
+          SDKMANAGER="${SDK_DIR}/cmdline-tools/latest/bin/sdkmanager"
+          yes | "${SDKMANAGER}" --licenses > /dev/null 2>&1 || true
+          "${SDKMANAGER}" "platforms;android-35" "build-tools;35.0.0" "build-tools;36.0.0"
+
       - name: Ensure gradlew is executable
         run: |
           sed -i 's/\r$//' gradlew
           chmod +x gradlew
 
       - name: Build Debug APK (ARMv7 / Android 11)
-        run: ./gradlew assembleDebug --no-daemon
+        run: ./gradlew assembleDebug --no-daemon --stacktrace
 
       - name: Prepare release asset and notes
         run: |
